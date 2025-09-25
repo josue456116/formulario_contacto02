@@ -1,0 +1,137 @@
+/* Reset y base */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  margin: 0;
+  padding: 40px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.formulario-contenedor {
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 480px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 700;
+  color: #333;
+}
+
+.campo-form {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  display: block;
+  color: #555;
+}
+
+.input-icono {
+  display: flex;
+  align-items: center;
+  border: 1.8px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 15px;
+  background-color: #fafafa;
+  transition: border-color 0.3s ease;
+}
+
+.input-icono:focus-within {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102,126,234,0.5);
+}
+
+.input-icono input,
+.input-icono textarea {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 15px;
+  background-color: transparent;
+  color: #333;
+}
+
+textarea {
+  resize: vertical;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1.8px solid #ccc;
+  transition: border-color 0.3s ease;
+}
+
+textarea:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102,126,234,0.5);
+}
+
+.icono {
+  width: 22px;
+  height: 22px;
+  margin-right: 10px;
+  color: #667eea;
+  flex-shrink: 0;
+}
+
+button {
+  background: #667eea;
+  color: white;
+  border: none;
+  width: 100%;
+  padding: 15px;
+  font-size: 16px;
+  font-weight: 700;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  box-shadow: 0 5px 15px rgba(102,126,234,0.4);
+}
+
+button:hover {
+  background: #5469d4;
+  box-shadow: 0 8px 20px rgba(84,105,212,0.5);
+}
+
+.exito {
+  color: #28a745;
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.error {
+  color: #e74c3c;
+  font-size: 13px;
+  margin-top: 5px;
+  display: block;
+  min-height: 18px;
+}
+
+/* Estados de error en inputs */
+.input-icono.error-border {
+  border-color: #e74c3c !important;
+  box-shadow: 0 0 5px rgba(231, 76, 60, 0.7);
+}
+
+/* Responsive */
+@media (max-width: 520px) {
+  .formulario-contenedor {
+    padding: 25px 20px;
+  }
+}
